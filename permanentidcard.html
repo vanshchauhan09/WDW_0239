@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABES Permanent ID Card</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e9e9e9;
+    font-family: Arial, sans-serif;
+    padding: 40px 20px;
+}
+
+:root {
+    --maroon: #59232a;
+    --gold: #c99c36;
+    --light: #f1f3f1;
+}
+
+.permanent-card {
+    width: 290px;
+    min-height: 500px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 22px 18px;
+    text-align: center;
+    border: 1px solid #ddd;
+    color: #171717;
+}
+
+.permanent-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: var(--maroon);
+}
+
+.permanent-logo {
+    width: 48px;
+    height: 65px;
+    background: var(--maroon);
+    color: var(--gold);
+    border: 2px solid var(--gold);
+    clip-path: polygon(0 0, 100% 0, 100% 75%, 50% 100%, 0 75%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.permanent-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    letter-spacing: 1px;
+}
+
+.permanent-heading p {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.established {
+    font-size: 11px;
+    font-weight: bold;
+    margin: 5px 0 8px;
+}
+
+.student-photo {
+    width: 150px;
+    height: 175px;
+    object-fit: cover;
+    border: 3px solid #333;
+    background: #8d1d2b;
+}
+
+.student-name {
+    font-size: 21px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.course {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 6px 0;
+    border-bottom: 5px solid #222;
+    padding-bottom: 9px;
+}
+
+.student-details {
+    text-align: left;
+    margin-top: 12px;
+}
+
+.info {
+    display: flex;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 9px 0;
+}
+
+.info .key {
+    width: 115px;
+}
+
+.info .value {
+    flex: 1;
+}
+
+.barcode {
+    height: 30px;
+    width: 190px;
+    margin: 20px auto 8px;
+    background: repeating-linear-gradient(
+        90deg,
+        #111 0px,
+        #111 2px,
+        white 2px,
+        white 4px,
+        #111 4px,
+        #111 7px,
+        white 7px,
+        white 9px
+    );
+}
+
+.registrar {
+    text-align: right;
+    font-size: 11px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="permanent-card">
+
+    <div class="permanent-header">
+
+        <div class="permanent-logo">
+            ABES
+            <small>✦</small>
+        </div>
+
+        <div class="permanent-heading">
+            <h1>ABES</h1>
+            <p>Engineering College</p>
+        </div>
+
+    </div>
+
+    <div class="established">
+        Estd. 2000
+        <br>
+        College Code 032
+    </div>
+
+    <img src="my photo.jpg"
+    class="student-photo"
+    alt="Student Photo">
+
+    <div class="student-name">
+        Vansh Chauhan
+    </div>
+
+    <div class="course">
+        B.TECH (CSE AIML)
+    </div>
+
+    <div class="student-details">
+
+        <div class="info">
+            <span class="key">ADMISSION NO.</span>
+            <span class="value">:2026B15310239</span>
+        </div>
+
+        <div class="info">
+            <span class="key">DOB</span>
+            <span class="value">:16.09.2009</span>
+        </div>
+
+        <div class="info">
+            <span class="key">BLOOD GROUP</span>
+            <span class="value">:AB+</span>
+        </div>
+
+        <div class="info">
+            <span class="key">HOSTEL</span>
+            <span class="value">:No</span>
+        </div>
+
+        <div class="info">
+            <span class="key">VALID TILL</span>
+            <span class="value">:31.07.2030</span>
+        </div>
+
+    </div>
+
+    <div class="barcode"></div>
+
+    <div class="registrar">
+        Registrar
+    </div>
+
+</div>
+
+</body>
+</html>
