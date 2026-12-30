@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Page</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header, main, footer {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 1.5rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 1.5rem;
+    }
+
+    button {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 0.6rem 1rem;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    button:hover {
+      opacity: 0.92;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hello, World!</h1>
+    <p>Starter HTML5 template.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Interactive Counter</h2>
+      <p>Clicks: <strong id="count">0</strong></p>
+      <button id="btn" type="button">Click me</button>
+    </section>
+  </main>
+
+  <footer>
+    <small>Built with HTML, CSS, and JavaScript.</small>
+  </footer>
+
+  <script>
+    let count = 0;
+    const btn = document.getElementById("btn");
+    const output = document.getElementById("count");
+
+    btn.addEventListener("click", () => {
+      count += 1;
+      output.textContent = count;
+    });
+  </script>
+</body>
+</html>
