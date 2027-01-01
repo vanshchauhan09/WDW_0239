@@ -1,0 +1,702 @@
+/* =================================
+   STUDENTADDA - MAIN CSS
+   ================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f5f6fa;
+    color: #14213d;
+}
+
+/* NAVBAR */
+
+.navbar {
+    min-height: 75px;
+    background-color: #14213d;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 5%;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: #facc15;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #facc15;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.search-box {
+    display: flex;
+    background: white;
+    border-radius: 5px;
+    overflow: hidden;
+    height: 38px;
+}
+
+.search-box input {
+    width: 150px;
+    border: none;
+    outline: none;
+    padding: 10px;
+}
+
+.search-box button {
+    border: none;
+    background: #facc15;
+    padding: 0 12px;
+    cursor: pointer;
+}
+
+.account,
+.cart {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.account:hover,
+.cart:hover {
+    color: #facc15;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    background: #e9edf7;
+    min-height: 470px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 7%;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 540px;
+}
+
+.tagline,
+.small-heading {
+    color: #2563eb;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero-content h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    line-height: 1.15;
+    margin: 20px 0;
+    color: #14213d;
+}
+
+.hero-content h1 span {
+    color: #2563eb;
+}
+
+.hero-content p {
+    color: #555f70;
+    font-size: 1rem;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.primary-btn,
+.secondary-btn {
+    text-decoration: none;
+    padding: 13px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: #2563eb;
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #14213d;
+}
+
+.secondary-btn {
+    background: white;
+    color: #14213d;
+    border: 1px solid #14213d;
+}
+
+.secondary-btn:hover {
+    background: #14213d;
+    color: white;
+}
+
+.hero-image {
+    width: 48%;
+    max-width: 540px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(20, 33, 61, 0.15);
+}
+
+
+/* FEATURES */
+
+.features {
+    background: white;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 30px 5%;
+    gap: 20px;
+    text-align: center;
+}
+
+.feature span {
+    font-size: 2rem;
+}
+
+.feature h3 {
+    margin: 10px 0 5px;
+    font-size: 1rem;
+}
+
+.feature p {
+    color: #737b89;
+    font-size: 0.8rem;
+}
+
+
+/* COMMON SECTION */
+
+.section {
+    padding: 65px 7%;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.section-heading h2 {
+    font-size: 2rem;
+    margin-top: 8px;
+    color: #14213d;
+}
+
+.section-heading > p {
+    color: #687386;
+    font-size: 0.9rem;
+}
+
+
+/* CATEGORIES */
+
+.categories {
+    background: #f5f6fa;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.category-card {
+    background: white;
+    padding: 28px 20px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #e5e7eb;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.category-card:hover {
+    transform: translateY(-6px);
+    border-color: #2563eb;
+    box-shadow: 0 8px 20px rgba(20, 33, 61, 0.1);
+}
+
+.category-icon {
+    font-size: 2.8rem;
+    margin-bottom: 12px;
+}
+
+.category-card h3 {
+    margin-bottom: 8px;
+    color: #14213d;
+}
+
+.category-card p {
+    font-size: 0.85rem;
+    color: #737b89;
+}
+
+
+/* PRODUCTS */
+
+.products {
+    background: white;
+}
+
+.view-all {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(20, 33, 61, 0.12);
+}
+
+.product-img {
+    height: 220px;
+    position: relative;
+    background: #e9edf7;
+    overflow: hidden;
+}
+
+.product-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.product-card:hover .product-img img {
+    transform: scale(1.06);
+}
+
+.product-label {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #facc15;
+    color: #14213d;
+    padding: 5px 10px;
+    font-size: 0.7rem;
+    font-weight: bold;
+    border-radius: 3px;
+}
+
+.product-info {
+    padding: 18px;
+}
+
+.product-category {
+    font-size: 0.7rem;
+    color: #2563eb;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.product-info h3 {
+    font-size: 1.05rem;
+    margin: 10px 0;
+    color: #14213d;
+}
+
+.price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 12px 0;
+    color: #14213d;
+}
+
+.add-btn {
+    width: 100%;
+    background: #14213d;
+    color: white;
+    border: none;
+    padding: 11px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background: #2563eb;
+}
+
+
+/* STUDENT DEALS */
+
+.deals {
+    background: #14213d;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 55px 10%;
+    border-radius: 0;
+}
+
+.deal-content span {
+    color: #facc15;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.deal-content h2 {
+    font-size: 2.5rem;
+    margin: 15px 0;
+    line-height: 1.2;
+}
+
+.deal-content p {
+    color: #d1d5db;
+    max-width: 450px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.deal-btn {
+    display: inline-block;
+    text-decoration: none;
+    background: #facc15;
+    color: #14213d;
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.deal-btn:hover {
+    background: white;
+}
+
+.deal-emoji {
+    font-size: 9rem;
+}
+
+
+/* WHY STUDENTADDA */
+
+.why-us {
+    background: #f5f6fa;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.why-grid > div {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+}
+
+.why-grid span {
+    font-size: 2.2rem;
+}
+
+.why-grid h3 {
+    margin: 12px 0;
+}
+
+.why-grid p {
+    font-size: 0.88rem;
+    color: #737b89;
+    line-height: 1.6;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #14213d;
+    color: white;
+}
+
+.footer-main {
+    padding: 45px 7%;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 35px;
+}
+
+.footer-brand h2 {
+    margin-bottom: 15px;
+}
+
+.footer-brand h2 span {
+    color: #facc15;
+}
+
+.footer-brand p {
+    color: #cbd5e1;
+    max-width: 280px;
+    line-height: 1.7;
+    font-size: 0.9rem;
+}
+
+.footer-links h3 {
+    color: #facc15;
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+
+.footer-links a {
+    display: block;
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-top: 12px;
+    font-size: 0.85rem;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #facc15;
+    padding-left: 4px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #34415c;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    font-size: 0.8rem;
+    color: #cbd5e1;
+}
+
+.footer-bottom a {
+    color: #facc15;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .nav-right {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 40px 5%;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 14px;
+        font-size: 0.8rem;
+    }
+
+    .nav-right {
+        width: 100%;
+    }
+
+    .search-box {
+        flex: 1;
+    }
+
+    .search-box input {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 45px 20px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image img {
+        height: 240px;
+    }
+
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section {
+        padding: 45px 18px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .section-heading h2 {
+        font-size: 1.6rem;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .category-card {
+        padding: 20px 10px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .deals {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+        padding: 45px 20px;
+    }
+
+    .deal-content h2 {
+        font-size: 2rem;
+    }
+
+    .deal-emoji {
+        font-size: 5rem;
+    }
+
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+        padding: 35px 20px;
+        gap: 25px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+}
